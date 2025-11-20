@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Senior — Link in Bio</title>
+
+<style>
+body {
+  margin: 0;
+  background: #000;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  padding-top: 20px;
+}
+
+/* Laptop container */
+.laptop {
+  width: 900px;
+  position: relative;
+}
+
+/* Laptop frame */
+.laptop-screen {
+  width: 100%;
+  height: 520px;
+  background: #0a0a0a;
+  border: 14px solid #111;
+  border-radius: 14px;
+  box-shadow: 0 0 40px #0ff5, inset 0 0 20px #00aaff55;
+  background-size: cover;
+  background-position: center;
+  animation: fadeWallpapers 20s infinite;
+}
+
+/* JOI wallpaper (Blade Runner 2049) */
+@keyframes fadeWallpapers {
+  0%   { background-image: url('https://i.imgur.com/NmT8jwz.jpeg'); }
+  33%  { background-image: url('https://i.imgur.com/VqvtTth.jpeg'); }
+  66%  { background-image: url('https://i.imgur.com/YP5iEMp.jpeg'); }
+  100% { background-image: url('https://i.imgur.com/NmT8jwz.jpeg'); }
+}
+
+/* Icons Section */
+.links {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  background: rgba(255,255,255,0.10);
+  padding: 14px;
+  border-radius: 12px;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,0.2);
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.item:hover {
+  transform: scale(1.02);
+  background: rgba(255,255,255,0.18);
+}
+
+.item img {
+  width: 55px;
+  height: 55px;
+  margin-right: 14px;
+}
+
+.item-title {
+  font-size: 20px;
+  color: #fff;
+  font-weight: 600;
+}
+
+.item-sub {
+  font-size: 15px;
+  color: #bbb;
+}
+</style>
+</head>
+
+<body>
+
+<div class="laptop">
+  <div class="laptop-screen"></div>
+
+  <div class="links">
+    <!-- TV TIME -->
+    <a class="item" href="https://tvtime.com/r/3eGVm" target="_blank">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/3/3f/Tvtime-app-icon.png">
+      <div>
+        <div class="item-title">TV Time</div>
+        <div class="item-sub">Watchlist</div>
+      </div>
+    </a>
+
+    <!-- TASTE.IO -->
+    <a class="item" href="https://www.taste.io/users/priyanshu2005" target="_blank">
+      <img src="https://i.imgur.com/6nV9x2i.png">
+      <div>
+        <div class="item-title">Taste.io</div>
+        <div class="item-sub">Ratings</div>
+      </div>
+    </a>
+
+    <!-- LETTERBOXD -->
+    <a class="item" href="https://boxd.it/dQjur" target="_blank">
+      <img src="https://a.ltrbxd.com/logos/letterboxd-logo-v-neg-rgb.png">
+      <div>
+        <div class="item-title">Letterboxd</div>
+        <div class="item-sub">Movie Log</div>
+      </div>
+    </a>
+  </div>
+</div>
+
+</body>
+</html>
